@@ -7,7 +7,7 @@ The project analyses item-level CPI data from the Ministry of Statistics and Pro
 By combining Python-based data analytics, statistical comparisons and financial interpretation, this research transforms raw economic data into meaningful insights that can support smarter budgeting, procurement planning and economic decision-making
 is an applied financial and economic research project that explores India's Consumer Price Index (CPI) to understand inflation movements, regional price differences and their implications for household budgeting and financial planning.
 
-Project Objectives-
+ A Project Objectives-
 
 1 Analyse monthly CPI inflation trends across Urban and Rural India.
 
@@ -23,13 +23,13 @@ Project Objectives-
 
 7 Translate economic findings into practical financial and managerial recommendations.
 
-Dataset Structure:
+B Dataset Structure:
 
 The dataset contains item identification variables, monthly inflation percentages, monthly CPI index values and a November rural–urban inflation gap variable.
 
 The analysis uses item-level data and simple unweighted averages. These averages are not equivalent to official weighted headline CPI inflation.
 
-Tools & Technologies used-
+C Tools & Technologies used-
 
 Python: Core programming language.
 
@@ -44,7 +44,7 @@ Matplotlib: Data visualization.
 Seaborn: Statistical visualization.
 
 
- Project Workflow-
+ D Project Workflow-
 
 The project follows a structured analytical approach:
 
@@ -75,7 +75,7 @@ The project follows a structured analytical approach:
 13 Financial & Economic Interpretation
 
 
-Data Source & References-
+E Data Source & References-
 
 The project is based on the Consumer Price Index framework and the CPI dataset used for the analysis.
 
