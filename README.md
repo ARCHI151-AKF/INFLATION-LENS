@@ -1,5 +1,5 @@
 # INFLATION-LENS
-PROJECT ON INFLATION AND BUDGET INTELLIGENCE
+## PROJECT ON INFLATION AND BUDGET INTELLIGENCE
 is an applied financial and economic research project that explores India's Consumer Price Index (CPI) to understand inflation movements, regional price differences and their implications for household budgeting and financial planning.
 
 The project analyses item-level CPI data from the Ministry of Statistics and Programme Implementation (MoSPI), comparing Urban and Rural inflation patterns from January to November 2026.
@@ -7,7 +7,7 @@ The project analyses item-level CPI data from the Ministry of Statistics and Pro
 By combining Python-based data analytics, statistical comparisons and financial interpretation, this research transforms raw economic data into meaningful insights that can support smarter budgeting, procurement planning and economic decision-making
 is an applied financial and economic research project that explores India's Consumer Price Index (CPI) to understand inflation movements, regional price differences and their implications for household budgeting and financial planning.
 
- A Project Objectives-
+## A) Project Objectives-
 
 1 Analyse monthly CPI inflation trends across Urban and Rural India.
 
@@ -23,13 +23,13 @@ is an applied financial and economic research project that explores India's Cons
 
 7 Translate economic findings into practical financial and managerial recommendations.
 
-B Dataset Structure:
+## B) Dataset Structure:
 
 The dataset contains item identification variables, monthly inflation percentages, monthly CPI index values and a November rural–urban inflation gap variable.
 
 The analysis uses item-level data and simple unweighted averages. These averages are not equivalent to official weighted headline CPI inflation.
 
-C Tools & Technologies used-
+## C) Tools & Technologies used-
 
 Python: Core programming language.
 
@@ -44,7 +44,7 @@ Matplotlib: Data visualization.
 Seaborn: Statistical visualization.
 
 
- D Project Workflow-
+## D Project Workflow-
 
 The project follows a structured analytical approach:
 
@@ -74,8 +74,30 @@ The project follows a structured analytical approach:
 
 13 Financial & Economic Interpretation
 
+## E) Key Findings
 
-E Data Source & References-
+### Finding 1: Inflation Trends
+- Rural inflation remained higher than urban inflation in all 11 months.
+- November rural inflation: 6.61%.
+- November urban inflation: 5.76%.
+- Average monthly rural inflation premium: 0.62 percentage points.
+
+### Finding 2: Category-wise Inflation
+- Category averages can hide differences at the individual item level.
+- Some expenditure items experienced higher rural price increases.
+
+## F) Business Implications
+- Separate rural and urban budget assumptions.
+- Monitor changes in purchasing costs.
+- Improve procurement planning.
+- Review budgets regularly.
+
+
+## G) Conclusion
+The analysis highlights differences in rural and urban inflation. It shows why businesses should use data-driven budgeting and regularly monitor price movements.
+
+
+## H) Data Source & References-
 
 The project is based on the Consumer Price Index framework and the CPI dataset used for the analysis.
 
